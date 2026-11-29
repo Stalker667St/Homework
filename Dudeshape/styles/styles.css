@@ -1,0 +1,205 @@
+:root {
+  --comment-color: #222222;
+  --text-color: #555555;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  text-decoration: none;
+}
+
+h1 {
+  display: block;
+}
+
+body { 
+  font-family: "Red Had Display", sans-serif;
+}
+
+/* HEADER */
+
+header {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  z-index: 2;
+}
+
+.container {
+  width: 1280px;
+  padding: 0 20px;
+  margin: 0 auto;
+}
+
+header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: var(--comment-color);
+  font-style: italic;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 1.25;
+}
+
+.logo::after {
+  content: "";
+  display: block;
+  height: 2px;
+  background-color: black;
+}
+
+nav ul {
+  display: flex;
+  gap: 40px;
+}
+
+nav a {
+  padding: 40px 0;
+  display: block;
+  color: var(--comment-color);
+  font-size: 16px;
+}
+
+.external-links {
+  display: flex;
+  gap: 24px;
+}
+
+.external-links li svg {
+  width: 24px;
+  height: 24px;
+}
+
+/* HERO */
+.hero {
+  position: relative;
+  min-height: 748px;
+  padding-top: 138px;
+  background-color: #f9f6f5;
+}
+
+.hero .container {
+  display: grid;
+  align-items: center;
+  gap: 0;
+}
+
+.hero-content h1 {
+  width: 622px;
+  height: 140px;
+  margin-bottom: 16px;
+  font-family: "Raleway", sans-serif;
+  font-size: 46px;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.hero-content p {
+  width: 516px;
+  height: 96px;
+  margin-bottom: 18px;
+  color: #77716f;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.hero-content form {
+  display: flex;
+  width: 326px;
+  height: 60px;
+  margin-bottom: 30px;
+  padding: 5px;
+  background-color: white;
+}
+
+.hero-content input {
+  width: 100%;
+  min-width: 0;
+  border: none;
+  outline: none;
+  font: inherit;
+  font-size: 11px;
+}
+
+.hero-content button {
+  display: flex;
+  width: 50px;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background-color: #3b2d2b;
+  cursor: pointer;
+}
+
+.hero-content form svg {
+  width: 18px;
+  height: 18px;
+  fill: white;
+}
+
+.shop-button {
+  display: inline-flex;
+  width: 178px;
+  height: 60px;
+  align-items: center;
+  justify-content: center;
+  background-color: #3b2d2b;
+  color: white;
+  font-size: 14px;
+}
+
+.hero-image {
+  position: absolute;
+  top: 138px;
+  right: 0;
+  width: 796px;
+  height: 610px;
+
+}
+
+.hero-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+
+}
+
+.controls {
+  position: absolute;
+  bottom: 16px;
+  left: 20px;
+  display: flex;
+  gap: 14px;
+}
+
+.controls button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.controls svg {
+  width: 18px;
+  height: 18px;
+  fill: var(--comment-color);
+}
