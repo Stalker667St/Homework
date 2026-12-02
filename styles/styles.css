@@ -1,6 +1,7 @@
 :root {
-  --comment-color: #222222;
+  --logo-color: #222222;
   --text-color: #555555;
+  --button-color: #402f2c;
 }
 
 h1,
@@ -24,8 +25,8 @@ h1 {
   display: block;
 }
 
-body { 
-  font-family: "Red Had Display", sans-serif;
+body {
+  font-family: "Red Hat Display", sans-serif;
 }
 
 /* HEADER */
@@ -38,7 +39,8 @@ header {
 }
 
 .container {
-  width: 1280px;
+  width: 100%;
+  max-width: 1280px;
   padding: 0 20px;
   margin: 0 auto;
 }
@@ -50,7 +52,7 @@ header .container {
 }
 
 .logo {
-  color: var(--comment-color);
+  color: var(--logo-color);
   font-style: italic;
   font-weight: 700;
   font-size: 24px;
@@ -72,7 +74,7 @@ nav ul {
 nav a {
   padding: 40px 0;
   display: block;
-  color: var(--comment-color);
+  color: var(--logo-color);
   font-size: 16px;
 }
 
@@ -87,49 +89,54 @@ nav a {
 }
 
 /* HERO */
+
 .hero {
   position: relative;
   min-height: 748px;
   padding-top: 138px;
   background-color: #f9f6f5;
+  background-image: url("../images/photo.jpg");
+  background-repeat: no-repeat;
+  background-position: right 138px;
+  background-size: auto 610px;
 }
 
 .hero .container {
-  display: grid;
-  align-items: center;
-  gap: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
 }
 
-.hero-content h1 {
-  width: 622px;
-  height: 140px;
-  margin-bottom: 16px;
-  font-family: "Raleway", sans-serif;
-  font-size: 46px;
+.hero h1 {
+  max-width: 621px;
+  margin-bottom: 30px;
+  font-family: "Red Hat Display", sans-serif;
+  font-size: 56px;
   font-weight: 500;
-  line-height: 1.2;
+  line-height: 125%;
 }
 
-.hero-content p {
-  width: 516px;
-  height: 96px;
-  margin-bottom: 18px;
-  color: #77716f;
-  font-size: 14px;
-  line-height: 1.6;
+.hero p {
+  max-width: 516px;
+  margin-bottom: 30px;
+  color: #555555;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 160%;
 }
 
-.hero-content form {
+.hero form {
   display: flex;
   width: 326px;
-  height: 60px;
-  margin-bottom: 30px;
+  margin-bottom: 60px;
   padding: 5px;
   background-color: white;
 }
 
-.hero-content input {
+.hero input {
   width: 100%;
+  height: 38px;
   min-width: 0;
   border: none;
   outline: none;
@@ -137,9 +144,9 @@ nav a {
   font-size: 11px;
 }
 
-.hero-content button {
+.hero form button {
   display: flex;
-  width: 50px;
+  width: 28px;
   flex-shrink: 0;
   align-items: center;
   justify-content: center;
@@ -148,51 +155,40 @@ nav a {
   cursor: pointer;
 }
 
-.hero-content form svg {
-  width: 18px;
-  height: 18px;
+.hero form svg {
+  width: 16px;
+  height: 16px;
   fill: white;
 }
 
 .shop-button {
   display: inline-flex;
-  width: 178px;
-  height: 60px;
+  width: 148px;
+  height: 56px;
   align-items: center;
   justify-content: center;
-  background-color: #3b2d2b;
+  background-color: #402f2c;
   color: white;
-  font-size: 14px;
-}
-
-.hero-image {
-  position: absolute;
-  top: 138px;
-  right: 0;
-  width: 796px;
-  height: 610px;
-
-}
-
-.hero-image img {
-  display: block;
-  width: 100%;
-  height: 100%;
-
+  font-size: 16px;
+  line-height: 24px;
 }
 
 .controls {
   position: absolute;
-  bottom: 16px;
-  left: 20px;
+  bottom: 0;
+  left: 46%;
   display: flex;
-  gap: 14px;
+  width: 146px;
+  height: 138px;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  background-color: #f9f6f5;
 }
 
 .controls button {
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  width: 40px;
+  height: 40px;
   border: none;
   background: transparent;
   cursor: pointer;
